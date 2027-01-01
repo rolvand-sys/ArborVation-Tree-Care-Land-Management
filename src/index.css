@@ -1,0 +1,82 @@
+@import "tailwindcss";
+@source not "../docs";
+@source not "../dist";
+
+:root {
+  /* Primary: ArborVation Canopy & Forest Greens from Logo */
+  --cv-primary: #27573D;
+  --cv-primary-dark: #1C422E;
+  --cv-primary-ink: #1B3B2B;
+
+  /* Secondary: Warm Parchment Cream & Sage Foliage Accents + Earth Bark Tone */
+  --cv-accent: #EFE8D3;
+  --cv-accent-light: #FAF7EE;
+  --cv-gray: #524B3E;
+  --cv-sage: #4B7355;
+  --cv-sage-soft: #E9EFE3;
+  --cv-light-green: #7BA87F;
+  --cv-earth: #6B4A31;
+
+  /* Deep Woodland Surfaces matching Outer Logo Emblem */
+  --cv-dark-surface: #142B1F;
+  --cv-dark-card: #1F3E2D;
+
+  /* Light Cream Canvas & Earth Borders matching Logo Backdrop */
+  --cv-canvas: #F6F2E4;
+  --cv-surface: #FAF7EE;
+  --cv-border: #DDD4BE;
+  --cv-ink: #1B3B2B;
+  --cv-muted: #524B3E;
+}
+
+@theme {
+  --font-display: "Bowlby One", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Gelasio", ui-serif, Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(ellipse at 18% 20%, rgba(75, 115, 85, 0.30) 0%, transparent 56%),
+    radial-gradient(ellipse at 85% 82%, rgba(107, 74, 49, 0.24) 0%, transparent 52%),
+    radial-gradient(ellipse at 50% 0%, rgba(239, 232, 211, 0.06) 0%, transparent 48%);
+}
+
+@keyframes voiceBar {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.45in;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #1B3B2B !important;
+  }
+}

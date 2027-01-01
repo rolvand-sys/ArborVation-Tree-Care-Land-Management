@@ -1,0 +1,10 @@
+{
+  "name": "ArborVation Tree Care & Land Management",
+  "description": "ArborVation Tree Care & Land Management | Certified Arborist Tree Removal, Crane Tree Work, Forestry Mulching, Stump Grinding & Land Clearing — Green Cove Springs & Jacksonville, FL\nServing Green Cove Springs, Orange Park, Fleming Island, Jacksonville, Ponte Vedra & St. Augustine · (904) 521-3127 · Scott & Krissa Arend",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
